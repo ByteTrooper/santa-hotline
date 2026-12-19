@@ -35,6 +35,10 @@ make test                         # 18 tests, no network
 
 Then open `site/index.html`.
 
+## Demo
+
+`demo/santa-hotline-demo.mp4` (58 seconds): the live agent on Bolna, the pipeline running, and the repo.
+
 ## What is real, and what is not
 
 - The agent is live on Bolna: `Santa Hotline`, agent id `1fce1cea-2a1f-4dc9-b895-9bbda26641be`, created through the API from the files in `agent/`.
