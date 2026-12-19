@@ -4,6 +4,16 @@ A phone number your team calls to give their Secret Santa wishlist, so the organ
 
 Built on [Bolna](https://bolna.ai) voice agents for the WeMakeDevs Voice AI Mixer, 19 Dec 2026.
 
+## Talk to the live agent
+
+The agent is live on Bolna, agent id `1fce1cea-2a1f-4dc9-b895-9bbda26641be`. To reach it yourself:
+
+1. Open https://platform.bolna.ai and sign in.
+2. Agent Studio, then **Santa Hotline**.
+3. Bottom right: **Test options** -> **Web Call** (talk to it in the browser, no phone minutes), or **Get a call from agent** to have it ring your phone.
+
+Ask it for a wishlist the way a colleague would, and try to derail it: interrupt, change the budget halfway, refuse the last question. It is the same agent the pipeline reads.
+
 ## The problem
 
 Someone in every office and friend group ends up as the Secret Santa organiser. Their December goes on chasing people for a budget, a couple of gift ideas, and one thing they absolutely do not want. Half the answers arrive as "idk, surprise me", which is how three people end up with the same scented candle.
@@ -37,13 +47,13 @@ Then open `site/index.html`.
 
 ## Demo
 
-`demo/santa-hotline-demo.mp4` (58 seconds): the live agent on Bolna, the pipeline running, and the repo.
+`demo/santa-hotline-demo.mp4` (58 seconds): the live agent on Bolna, the pipeline running, and the repo. It is a screen walkthrough of real screens and real command output, not a recording of a phone call, because there was no phone to call from.
 
 ## What is real, and what is not
 
 - The agent is live on Bolna: `Santa Hotline`, agent id `1fce1cea-2a1f-4dc9-b895-9bbda26641be`, created through the API from the files in `agent/`.
 - The pipeline (pull, extract, pair, page) is real code with real tests, and every command in this README was run against it.
-- `tests/fixtures/off_script_call.txt` is a hand-written transcript used by the tests, so the repo can be checked without spending call credits. It is a fixture, not a customer call.
+- There is no call audio in the demo. The four transcripts in `data/calls/` and `tests/fixtures/` are hand-written fixtures, written to exercise the parser and the page, so the repo can be checked without spending call credits. They are not recordings and nobody said them out loud. A trial Bolna account can only dial a number verified by SMS, and the in-browser Web Call needs a microphone, so a build done away from the venue has no way to hear its own agent end to end. That is the one gap, and it is stated here rather than papered over.
 
 ## Layout
 

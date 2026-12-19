@@ -87,6 +87,7 @@ def main() -> None:
 <header>
   <h1>Secret Santa, sorted by phone</h1>
   <p class="lede">{len(wishlists)} wishlists collected by the Santa Hotline, {len(draw['pairs'])} pairs drawn.</p>
+  <p class="lede">The voice agent behind this is live on Bolna (agent id 1fce1cea-2a1f-4dc9-b895-9bbda26641be). To talk to it: platform.bolna.ai, Agent Studio, Santa Hotline, Test options, Web Call.</p>
 </header>
 <main>
   <section>
