@@ -43,7 +43,7 @@ Then open `site/index.html`.
 
 ## Demo
 
-`demo/santa-hotline-demo.mp4` (58 seconds): the live agent on Bolna, the pipeline running, and the repo. It is a screen walkthrough of real screens and real command output, not a recording of a phone call, because there was no phone to call from.
+`demo/santa-hotline-demo.mp4` (73 seconds): the live agent on Bolna, the pipeline running, and the repo. It is a screen walkthrough of real screens and real command output, not a recording of a phone call, because there was no phone to call from.
 
 ## What is real, and what is not
 
