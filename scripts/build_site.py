@@ -87,7 +87,7 @@ def main() -> None:
 <header>
   <h1>Secret Santa, sorted by phone</h1>
   <p class="lede">{len(wishlists)} wishlists collected by the Santa Hotline, {len(draw['pairs'])} pairs drawn.</p>
-  <p class="lede">The voice agent behind this is live on Bolna (agent id 1fce1cea-2a1f-4dc9-b895-9bbda26641be). To talk to it: platform.bolna.ai, Agent Studio, Santa Hotline, Test options, Web Call.</p>
+  <p class="lede">The voice agent behind this is live on Bolna. <strong>Click the pill at the bottom right and give it a wishlist</strong>: that is the real agent on a real web call, the same one the pipeline reads. Agent id 1fce1cea-2a1f-4dc9-b895-9bbda26641be.</p>
 </header>
 <main>
   <section>
@@ -100,7 +100,16 @@ def main() -> None:
     <div class="grid">{''.join(cards) or "<p class='empty'>No calls yet.</p>"}</div>
   </section>
 </main>
-<footer>Built from real calls on Bolna. Wishlists are read from the call transcripts by scripts/extract.py; anything it could not read is listed as still needed rather than guessed.</footer>
+<footer>Built on Bolna. Wishlists are read from transcripts by scripts/extract.py; anything it could not read is listed as still needed rather than guessed. The four wishlists on this page are hand-written fixtures, not recordings: the pipeline that reads real calls is the same one.</footer>
+<!-- The real agent, callable from this page: Bolna's web-call widget, keyed to this domain only. -->
+<bolna-widget
+  agent-id="1fce1cea-2a1f-4dc9-b895-9bbda26641be"
+  public-key="pk_8430bf9d1c98da6ac3c8e6fd5958f67c"
+  variant="pill"
+  heading="Secret Santa Hotline"
+  subheading="Give your wishlist in a minute">
+</bolna-widget>
+<script src="https://cdn.jsdelivr.net/gh/bolna-ai/web-call@v3.1.0/dist/bolna-widget.min.js" async></script>
 </body>
 </html>
 """

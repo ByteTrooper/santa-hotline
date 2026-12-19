@@ -6,13 +6,9 @@ Built on [Bolna](https://bolna.ai) voice agents for the WeMakeDevs Voice AI Mixe
 
 ## Talk to the live agent
 
-The agent is live on Bolna, agent id `1fce1cea-2a1f-4dc9-b895-9bbda26641be`. To reach it yourself:
+Open **https://bytetrooper.github.io/santa-hotline/** and click the pill at the bottom right. That starts a real call with the real agent in your browser: Bolna's web-call widget, keyed to that domain only, no login, no phone. Say you want a paperback and a pen, then try to derail it: interrupt, change the budget halfway, refuse the last question.
 
-1. Open https://platform.bolna.ai and sign in.
-2. Agent Studio, then **Santa Hotline**.
-3. Bottom right: **Test options** -> **Web Call** (talk to it in the browser, no phone minutes), or **Get a call from agent** to have it ring your phone.
-
-Ask it for a wishlist the way a colleague would, and try to derail it: interrupt, change the budget halfway, refuse the last question. It is the same agent the pipeline reads.
+The same agent is in the Bolna dashboard, agent id `1fce1cea-2a1f-4dc9-b895-9bbda26641be`: Agent Studio -> Santa Hotline -> Test options -> Web Call or Get a call from agent.
 
 ## The problem
 
