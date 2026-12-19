@@ -1,0 +1,8 @@
+{
+  "id": "sample-meera",
+  "status": "completed",
+  "conversation_duration": 62,
+  "transcript": "assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?\nuser: Hi, this is Meera. Wait, is this a real person?\nassistant: No, I am an AI. I am just here to take your wishlist. What budget would you like to set, in rupees?\nuser: Okay, five hundred.\nassistant: Five hundred. What would you like as a gift?\nuser: A plant would be nice. Something I cannot kill, I travel a lot. Maybe also a book about design.\nassistant: A low-maintenance plant and a design book. Anything to avoid?\nuser: Nothing really.\nassistant: So Meera, five hundred, a plant that survives travel and a design book. Right?\nuser: Yes.\nassistant: Recorded. The organiser will match you with someone. Bye!\n",
+  "user_number": null,
+  "fixture": true
+}

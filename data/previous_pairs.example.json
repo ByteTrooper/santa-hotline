@@ -1,0 +1,5 @@
+[
+  { "giver": "Priya", "receiver": "Arjun" },
+  { "giver": "Arjun", "receiver": "Meera" },
+  { "giver": "Meera", "receiver": "Priya" }
+]

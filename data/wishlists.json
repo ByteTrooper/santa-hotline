@@ -1,0 +1,61 @@
+[
+  {
+    "name": "Arjun",
+    "budget_inr": 1500,
+    "ideas": [
+      "mechanical keyboard",
+      "or honestly a good coffee subscription"
+    ],
+    "avoid": "No clothes please, I always get the size wrong",
+    "missing": [],
+    "transcript": "assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?\nuser: Arjun.\nassistant: Arjun, got it. What budget are you thinking, in rupees?\nuser: Fifteen hundred is fine.\nassistant: Fifteen hundred. What would you like as a gift?\nuser: I'd love a mechanical keyboard, or honestly a good coffee subscription, I drink a lot of coffee.\nassistant: A mechanical keyboard or a coffee subscription. Anything you'd rather not get?\nuser: No clothes please, I always get the size wrong.\nassistant: So Arjun, fifteen hundred, a mechanical keyboard or a coffee subscription, and no clothes. Right?\nuser: Yes, that's right.\nassistant: Recorded. The organiser will match you with someone. Bye!\n",
+    "call_id": "sample-arjun",
+    "duration_s": 55,
+    "phone": null
+  },
+  {
+    "name": "Dev",
+    "budget_inr": 1000,
+    "ideas": [
+      "good pair of socks",
+      "the nice wool ones",
+      "And a chocolate box"
+    ],
+    "avoid": "No mugs",
+    "missing": [],
+    "transcript": "assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?\nuser: Dev.\nassistant: Dev, what budget are you thinking, in rupees?\nuser: I don't know, whatever the group is doing. Maybe a thousand?\nassistant: A thousand it is. What would you like as a gift?\nuser: I want a good pair of socks, the nice wool ones. And a chocolate box, the dark kind.\nassistant: Wool socks and dark chocolate. Anything you'd rather not get?\nuser: No mugs. Everyone gets me mugs.\nassistant: Dev, a thousand, wool socks and dark chocolate, no mugs. Right?\nuser: Correct.\nassistant: Recorded. The organiser will match you with someone. Bye!\n",
+    "call_id": "sample-dev",
+    "duration_s": 69,
+    "phone": null
+  },
+  {
+    "name": "Meera",
+    "budget_inr": 500,
+    "ideas": [
+      "A plant would be nice",
+      "Something I cannot kill",
+      "a book about design"
+    ],
+    "avoid": "Nothing really",
+    "missing": [],
+    "transcript": "assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?\nuser: Hi, this is Meera. Wait, is this a real person?\nassistant: No, I am an AI. I am just here to take your wishlist. What budget would you like to set, in rupees?\nuser: Okay, five hundred.\nassistant: Five hundred. What would you like as a gift?\nuser: A plant would be nice. Something I cannot kill, I travel a lot. Maybe also a book about design.\nassistant: A low-maintenance plant and a design book. Anything to avoid?\nuser: Nothing really.\nassistant: So Meera, five hundred, a plant that survives travel and a design book. Right?\nuser: Yes.\nassistant: Recorded. The organiser will match you with someone. Bye!\n",
+    "call_id": "sample-meera",
+    "duration_s": 62,
+    "phone": null
+  },
+  {
+    "name": "Priya",
+    "budget_inr": 800,
+    "ideas": [
+      "good paperback",
+      "and honestly anything for my desk",
+      "a nice pen maybe"
+    ],
+    "avoid": "Please no more mugs",
+    "missing": [],
+    "transcript": "assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?\nuser: Yeah, hi, it's Priya.\nassistant: Priya, nice. What budget are you thinking, in rupees?\nuser: Hmm, I hadn't thought about it. Maybe around a thousand? Actually no, let's keep it to eight hundred.\nassistant: Eight hundred it is. What would you like as a gift, one or two ideas?\nuser: I'd love a good paperback, and honestly anything for my desk, a nice pen maybe.\nassistant: Got it, a paperback and a nice pen. Is there anything you'd rather not get?\nuser: Please no more mugs. I have about nine.\nassistant: No mugs, noted. So, Priya, budget eight hundred, a paperback and a nice pen for your desk, and nothing that is a mug. Is that right?\nuser: That's right.\nassistant: Recorded. The organiser will match you with someone. Bye!\n",
+    "call_id": "sample-priya",
+    "duration_s": 48,
+    "phone": null
+  }
+]

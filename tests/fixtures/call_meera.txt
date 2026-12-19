@@ -1,0 +1,11 @@
+assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?
+user: Hi, this is Meera. Wait, is this a real person?
+assistant: No, I am an AI. I am just here to take your wishlist. What budget would you like to set, in rupees?
+user: Okay, five hundred.
+assistant: Five hundred. What would you like as a gift?
+user: A plant would be nice. Something I cannot kill, I travel a lot. Maybe also a book about design.
+assistant: A low-maintenance plant and a design book. Anything to avoid?
+user: Nothing really.
+assistant: So Meera, five hundred, a plant that survives travel and a design book. Right?
+user: Yes.
+assistant: Recorded. The organiser will match you with someone. Bye!

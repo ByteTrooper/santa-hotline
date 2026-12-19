@@ -1,0 +1,22 @@
+{
+  "seed": 7,
+  "pairs": [
+    {
+      "giver": "Arjun",
+      "receiver": "Meera"
+    },
+    {
+      "giver": "Dev",
+      "receiver": "Priya"
+    },
+    {
+      "giver": "Meera",
+      "receiver": "Arjun"
+    },
+    {
+      "giver": "Priya",
+      "receiver": "Dev"
+    }
+  ],
+  "held_out": []
+}

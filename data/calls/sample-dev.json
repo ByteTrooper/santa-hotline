@@ -1,0 +1,8 @@
+{
+  "id": "sample-dev",
+  "status": "completed",
+  "conversation_duration": 69,
+  "transcript": "assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?\nuser: Dev.\nassistant: Dev, what budget are you thinking, in rupees?\nuser: I don't know, whatever the group is doing. Maybe a thousand?\nassistant: A thousand it is. What would you like as a gift?\nuser: I want a good pair of socks, the nice wool ones. And a chocolate box, the dark kind.\nassistant: Wool socks and dark chocolate. Anything you'd rather not get?\nuser: No mugs. Everyone gets me mugs.\nassistant: Dev, a thousand, wool socks and dark chocolate, no mugs. Right?\nuser: Correct.\nassistant: Recorded. The organiser will match you with someone. Bye!\n",
+  "user_number": null,
+  "fixture": true
+}

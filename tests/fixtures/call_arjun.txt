@@ -1,0 +1,11 @@
+assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?
+user: Arjun.
+assistant: Arjun, got it. What budget are you thinking, in rupees?
+user: Fifteen hundred is fine.
+assistant: Fifteen hundred. What would you like as a gift?
+user: I'd love a mechanical keyboard, or honestly a good coffee subscription, I drink a lot of coffee.
+assistant: A mechanical keyboard or a coffee subscription. Anything you'd rather not get?
+user: No clothes please, I always get the size wrong.
+assistant: So Arjun, fifteen hundred, a mechanical keyboard or a coffee subscription, and no clothes. Right?
+user: Yes, that's right.
+assistant: Recorded. The organiser will match you with someone. Bye!

@@ -1,0 +1,11 @@
+assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?
+user: Dev.
+assistant: Dev, what budget are you thinking, in rupees?
+user: I don't know, whatever the group is doing. Maybe a thousand?
+assistant: A thousand it is. What would you like as a gift?
+user: I want a good pair of socks, the nice wool ones. And a chocolate box, the dark kind.
+assistant: Wool socks and dark chocolate. Anything you'd rather not get?
+user: No mugs. Everyone gets me mugs.
+assistant: Dev, a thousand, wool socks and dark chocolate, no mugs. Right?
+user: Correct.
+assistant: Recorded. The organiser will match you with someone. Bye!

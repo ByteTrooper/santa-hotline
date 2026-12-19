@@ -1,0 +1,8 @@
+{
+  "id": "sample-arjun",
+  "status": "completed",
+  "conversation_duration": 55,
+  "transcript": "assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?\nuser: Arjun.\nassistant: Arjun, got it. What budget are you thinking, in rupees?\nuser: Fifteen hundred is fine.\nassistant: Fifteen hundred. What would you like as a gift?\nuser: I'd love a mechanical keyboard, or honestly a good coffee subscription, I drink a lot of coffee.\nassistant: A mechanical keyboard or a coffee subscription. Anything you'd rather not get?\nuser: No clothes please, I always get the size wrong.\nassistant: So Arjun, fifteen hundred, a mechanical keyboard or a coffee subscription, and no clothes. Right?\nuser: Yes, that's right.\nassistant: Recorded. The organiser will match you with someone. Bye!\n",
+  "user_number": null,
+  "fixture": true
+}

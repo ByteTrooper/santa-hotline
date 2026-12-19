@@ -1,0 +1,11 @@
+assistant: Hi! This is the Secret Santa Hotline. It takes about a minute. Can I start with your first name?
+user: Yeah, hi, it's Priya.
+assistant: Priya, nice. What budget are you thinking, in rupees?
+user: Hmm, I hadn't thought about it. Maybe around a thousand? Actually no, let's keep it to eight hundred.
+assistant: Eight hundred it is. What would you like as a gift, one or two ideas?
+user: I'd love a good paperback, and honestly anything for my desk, a nice pen maybe.
+assistant: Got it, a paperback and a nice pen. Is there anything you'd rather not get?
+user: Please no more mugs. I have about nine.
+assistant: No mugs, noted. So, Priya, budget eight hundred, a paperback and a nice pen for your desk, and nothing that is a mug. Is that right?
+user: That's right.
+assistant: Recorded. The organiser will match you with someone. Bye!
