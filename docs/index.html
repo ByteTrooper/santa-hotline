@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Secret Santa, sorted by phone</title>
+<style>
+:root { color-scheme: light dark; --bg:#0f1720; --card:#17222e; --ink:#eef3f8; --muted:#9fb0c0; --accent:#e2564a; }
+* { box-sizing: border-box; }
+body { margin:0; font:16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+       background:var(--bg); color:var(--ink); }
+header { padding:32px 24px 8px; max-width:960px; margin:0 auto; }
+h1 { margin:0 0 4px; font-size:28px; letter-spacing:-0.02em; }
+p.lede { color:var(--muted); margin:0 0 24px; }
+main { max-width:960px; margin:0 auto; padding:0 24px 64px; }
+section { margin-bottom:32px; }
+h2 { font-size:14px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 12px; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:10px 12px; border-bottom:1px solid #26333f; vertical-align:top; }
+th { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+tr:last-child td { border-bottom:none; }
+.grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); }
+.card { background:var(--card); border-radius:12px; padding:16px 18px; }
+.card h3 { margin:0 0 6px; font-size:17px; }
+.card .budget { color:var(--accent); font-weight:600; }
+.card ul { margin:8px 0 0; padding-left:18px; color:var(--muted); }
+.card .avoid { color:var(--muted); font-size:14px; margin-top:10px; }
+.gap { color:#f0b429; font-size:14px; }
+.empty { color:var(--muted); font-style:italic; }
+footer { color:var(--muted); font-size:13px; padding:0 24px 48px; max-width:960px; margin:0 auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Secret Santa, sorted by phone</h1>
+  <p class="lede">4 wishlists collected by the Santa Hotline, 4 pairs drawn.</p>
+</header>
+<main>
+  <section>
+    <h2>Who gives to whom</h2>
+    <table><thead><tr><th>Giver</th><th>Receives</th></tr></thead><tbody><tr><td>Arjun</td><td>Meera</td></tr><tr><td>Dev</td><td>Priya</td></tr><tr><td>Meera</td><td>Arjun</td></tr><tr><td>Priya</td><td>Dev</td></tr></tbody></table>
+  </section>
+  
+  <section>
+    <h2>Wishlists</h2>
+    <div class="grid"><div class='card'><h3>Arjun</h3><div class='budget'>1500</div><ul><li>mechanical keyboard</li><li>or honestly a good coffee subscription</li></ul><div class='avoid'>Avoid: No clothes please, I always get the size wrong</div></div><div class='card'><h3>Dev</h3><div class='budget'>1000</div><ul><li>good pair of socks</li><li>the nice wool ones</li><li>And a chocolate box</li></ul><div class='avoid'>Avoid: No mugs</div></div><div class='card'><h3>Meera</h3><div class='budget'>500</div><ul><li>A plant would be nice</li><li>Something I cannot kill</li><li>a book about design</li></ul><div class='avoid'>Avoid: Nothing really</div></div><div class='card'><h3>Priya</h3><div class='budget'>800</div><ul><li>good paperback</li><li>and honestly anything for my desk</li><li>a nice pen maybe</li></ul><div class='avoid'>Avoid: Please no more mugs</div></div></div>
+  </section>
+</main>
+<footer>Built from real calls on Bolna. Wishlists are read from the call transcripts by scripts/extract.py; anything it could not read is listed as still needed rather than guessed.</footer>
+</body>
+</html>

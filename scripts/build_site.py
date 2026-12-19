@@ -105,6 +105,10 @@ def main() -> None:
 """
     target = ROOT / "site/index.html"
     target.write_text(page)
+    # GitHub Pages serves /docs on main, so keep a copy there for the hosted page.
+    docs = ROOT / "docs"
+    if docs.is_dir():
+        (docs / "index.html").write_text(page)
     print(f"wrote {target.relative_to(ROOT)} ({len(page)} bytes)")
 
 
